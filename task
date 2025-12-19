@@ -1,0 +1,32 @@
+
+
+## 🟢 **10 THEORY QUESTIONS (Web Developer)**
+
+1. What happens when you type a URL in the browser and press Enter?
+2. Difference between `==` and `===` in JavaScript?
+3. What is the difference between `var`, `let`, and `const`?
+4. What is hoisting in JavaScript?
+5. What is the DOM?
+6. What is the difference between `null` and `undefined`?
+7. What are HTTP methods? Name the most common ones and their use.
+8. What is REST API?
+9. What is the difference between frontend and backend?
+10. What is CORS and why is it needed?
+
+---
+
+## 🔵 **10 CODING QUESTIONS (Basic – Interview Level)**
+
+1. Find the **maximum number** in an array.
+2. Find the **minimum number** in an array.
+3. Check if an array is **sorted**.
+4. Check if an array has **duplicates**.
+5. Count how many times each element appears in an array.
+6. Reverse an array **without using built-in reverse**.
+7. Find the **first duplicate** in an array.
+8. Sum all numbers in an array.
+9. Remove duplicate values from an array.
+10. Check if a **string is a palindrome**.
+
+---
+
